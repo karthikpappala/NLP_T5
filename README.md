@@ -1,4 +1,22 @@
-# ASTE Project — Generative T5 Seq2Seq
+# Aspect Sentiment Extraction with T5
+
+## Problem
+
+Extract the aspect a reviewer is discussing, the related opinion, and emotional valence and arousal from text.
+
+## Approach
+
+Fine-tune T5-small to generate a structured text representation and parse it into aspect/opinion/sentiment records.
+
+## Results
+
+The saved [training report](report.md) records **0.6702 validation triplet F1** for the best T5-small epoch, compared with approximately **0.5900** for the documented ModernBERT baseline.
+
+![Validation results visualized from the repository training report.](docs/project-output.png)
+
+*Validation results visualized from the repository training report.*
+
+## Project notes
 
 This project implements Aspect Sentiment Triplet Extraction (ASTE) using a generative sequence-to-sequence approach powered by **T5-small**. It extracts `(Aspect, Opinion, Valence, Arousal)` quadruplets directly from text, avoiding the brittle BIO-tagging and cartesian-product issues of traditional extractive token classifier models.
 
